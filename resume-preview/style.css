@@ -32,7 +32,7 @@ h1, h2, h3, strong { font-weight: inherit; }
 .photo-slot {
   display: grid;
   place-items: center;
-  width: min(100%, 9.5rem);
+  width: 100%;
   aspect-ratio: 3 / 4;
   margin-bottom: 1.5rem;
   border: 1px dashed #a4b6ca;
