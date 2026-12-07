@@ -37,7 +37,7 @@ h1, h2, h3, strong { font-weight: inherit; }
   width: 100%;
   aspect-ratio: 3 / 4;
   margin-bottom: 1.5rem;
-  border: 1px dashed #a4b6ca;
+  border: 1px solid #a4b6ca;
   border-radius: .4rem;
   background: #fff;
   color: var(--ink-muted);
