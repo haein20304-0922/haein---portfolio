@@ -51,6 +51,9 @@ h1 { font-size: clamp(1.95rem, 3.4vw, 2.75rem); line-height: 1.1; letter-spacing
   letter-spacing: .03em;
 }
 .summary, .experience, .credentials { padding-inline: clamp(1.15rem, 4vw, 3rem); }
+@media (width > 40rem) {
+  .summary, .experience, .credentials { padding-inline-start: calc(clamp(1.15rem, 4vw, 3rem) + .75rem); }
+}
 .summary { padding-top: clamp(1.3rem, 3.8vw, 2.55rem); }
 .experience { padding-block: 1.65rem 0; }
 .credentials { padding-top: 1.5rem; }
