@@ -72,7 +72,7 @@ h2 {
   margin-bottom: .3rem;
   color: var(--navy);
   font-size: clamp(1.3rem, 2.4vw, 1.85rem);
-  letter-spacing: -.045em;
+  letter-spacing: .035em;
 }
 .story {
   margin-top: .45rem;
