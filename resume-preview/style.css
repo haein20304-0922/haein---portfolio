@@ -66,6 +66,7 @@ h2 {
   font-size: 1.15rem;
   letter-spacing: -.025em;
 }
+.summary h2 { font-size: 1rem; }
 .summary p { max-width: 42em; color: var(--ink-muted); }
 .summary strong {
   display: block;
