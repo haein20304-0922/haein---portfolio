@@ -74,6 +74,9 @@ h1 { font-size: clamp(1.95rem, 3.4vw, 2.75rem); line-height: 1.1; letter-spacing
 .resume-entry h3 { margin-bottom: .15rem; }
 .entry-meta { color: var(--ink-muted); font-size: .9rem; }
 .entry-detail { margin-top: .25rem; color: var(--ink-muted); font-size: .9rem; }
+.project-links { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin-top: .45rem; }
+.project-links a { color: #28557e; font-size: .9rem; text-underline-offset: .2em; }
+.project-links a:focus-visible { outline: 3px solid #175a95; outline-offset: 3px; }
 h2 {
   margin-bottom: .7rem;
   padding-bottom: .42rem;
@@ -182,11 +185,23 @@ dt { font-weight: 700; }
           </dl>
         </article>
       </section>
+      <section class="credentials" aria-labelledby="project-title">
+        <h2 id="project-title">프로젝트</h2>
+        <article class="resume-entry">
+          <h3>자기소개 웹 이력서</h3>
+          <p class="entry-meta">기획 · 디자인 결정 · AI와 협업</p>
+          <p class="entry-detail">채용 담당자가 경험을 빠르게 읽을 수 있도록 이력서형 페이지를 기획하고, AI와 함께 구현해 GitHub Pages에 배포했습니다.</p>
+          <p class="project-links">
+            <a href="https://haein20304-0922.github.io/haein---portfolio/resume-preview/">결과물 보기</a>
+            <a href="https://github.com/haein20304-0922/haein---portfolio/tree/main/resume-preview">소스 코드 보기</a>
+          </p>
+        </article>
+      </section>
       <section class="credentials" aria-labelledby="training-title">
         <h2 id="training-title">교육 및 자격</h2>
         <article class="resume-entry">
-          <h3>[교육 과정 또는 자격명]</h3>
-          <p class="entry-meta">[기관명] · [수료 또는 취득 시기]</p>
+          <h3>AI·IT 보안 교육 과정</h3>
+          <p class="entry-meta">수강 중</p>
         </article>
       </section>
     </div>
