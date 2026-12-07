@@ -32,7 +32,7 @@ h1, h2, h3, strong { font-weight: inherit; }
 .photo-slot {
   display: grid;
   place-items: center;
-  width: min(100%, 8.25rem);
+  width: min(100%, 9.5rem);
   aspect-ratio: 3 / 4;
   margin-bottom: 1.5rem;
   border: 1px dashed #a4b6ca;
@@ -41,7 +41,7 @@ h1, h2, h3, strong { font-weight: inherit; }
   color: var(--ink-muted);
   font-size: .9rem;
 }
-h1 { font-size: clamp(1.95rem, 3.4vw, 2.75rem); line-height: 1.1; letter-spacing: -.055em; }
+h1 { font-size: clamp(1.95rem, 3.4vw, 2.75rem); line-height: 1.1; letter-spacing: .035em; }
 .roman-name {
   margin-top: .45rem;
   color: #d9eeff;
@@ -118,7 +118,7 @@ dt { font-weight: 700; }
 @media (max-width: 40rem) {
   .resume { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .identity { display: flex; align-items: center; gap: 1rem; border-radius: .8rem .8rem 0 0; }
-  .photo-slot { width: 5.25rem; flex: none; margin: 0; }
+  .photo-slot { width: 5.8rem; flex: none; margin: 0; }
 }
 @media print {
   :root { background: #fff; }
