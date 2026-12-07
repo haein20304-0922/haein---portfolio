@@ -48,9 +48,15 @@ h1 { font-size: clamp(1.95rem, 3.4vw, 2.75rem); line-height: 1.1; letter-spacing
   font-size: 1.05rem;
   letter-spacing: .03em;
 }
-.summary, .experience { padding-inline: clamp(1.15rem, 4vw, 3rem); }
+.summary, .experience, .credentials { padding-inline: clamp(1.15rem, 4vw, 3rem); }
 .summary { padding-top: clamp(1.3rem, 3.8vw, 2.55rem); }
-.experience { padding-block: 1.65rem clamp(1.25rem, 3vw, 2.5rem); }
+.experience { padding-block: 1.65rem 0; }
+.credentials { padding-top: 1.5rem; }
+.credentials:last-child { padding-bottom: clamp(1.25rem, 3vw, 2.5rem); }
+.resume-entry { padding: .05rem 0 .65rem; border-bottom: 1px solid var(--rule); }
+.resume-entry h3 { margin-bottom: .15rem; }
+.entry-meta { color: var(--ink-muted); font-size: .9rem; }
+.entry-detail { margin-top: .25rem; color: var(--ink-muted); font-size: .9rem; }
 h2 {
   margin-bottom: .7rem;
   padding-bottom: .42rem;
